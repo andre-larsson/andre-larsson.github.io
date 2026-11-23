@@ -46,6 +46,16 @@ const groups = [
     ],
   },
   {
+    title: 'Learn',
+    projects: [
+      {
+        slug: 'riemann',
+        title: 'Riemann Hypothesis',
+        description: 'An interactive explainer of the Riemann hypothesis and how the zeros of the zeta function shape the primes.',
+      },
+    ],
+  },
+  {
     title: 'Music',
     projects: [
       {
