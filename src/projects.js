@@ -9,9 +9,29 @@ const groups = [
     title: 'Play',
     projects: [
       {
-        slug: 'games',
-        title: 'Games',
-        description: 'Small browser games: the push-puzzle Menhir, the deckbuilder Brinelight, the open-world sandbox Hotwire Bay and its sequel, and Per My Last ReQuest, where an in-browser language model follows your orders.',
+        slug: 'menhir',
+        title: 'Menhir',
+        description: 'A push-puzzle on walled islands at twilight: tip standing stones onto their sockets.',
+      },
+      {
+        slug: 'brinelight',
+        title: 'Brinelight',
+        description: 'A roguelike deckbuilder about the last lighthouse keeper and the tide.',
+      },
+      {
+        slug: 'per-my-last-request',
+        title: 'Per My Last ReQuest',
+        description: 'Write orders for a sellsword; a small language model in your browser plays the hero.',
+      },
+      {
+        slug: 'hotwire-bay',
+        title: 'Hotwire Bay',
+        description: 'An open-world sandbox: every seed grows a new island city with traffic and a day-night cycle.',
+      },
+      {
+        slug: 'hotwire-bay-2',
+        title: 'Hotwire Bay 2',
+        description: 'The sequel: steal cars, bikes and boats across a county of one city and four towns.',
       },
     ],
   },
