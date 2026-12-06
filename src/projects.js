@@ -84,6 +84,11 @@ const groups = [
         description: 'Experiment with font stacks, uploaded fonts, and type settings.',
       },
       {
+        slug: 'gildnote',
+        title: 'Gildnote',
+        description: 'Notes and to-dos, organised by project.',
+      },
+      {
         slug: 'hsl-shade-lab',
         title: 'HSL Shade Lab',
         description: 'Generate HSL shade ranges and tune each color manually.',
