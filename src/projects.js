@@ -33,6 +33,11 @@ const groups = [
         title: 'Hotwire Bay 2',
         description: 'The sequel: steal cars, bikes and boats across a county of one city and four towns.',
       },
+      {
+        slug: 'hairpin-theory',
+        title: 'Hairpin Theory',
+        description: 'A rally simulator with gravity and air as settings: drive stages on Earth, the Moon, Mars and Titan.',
+      },
     ],
   },
   {
