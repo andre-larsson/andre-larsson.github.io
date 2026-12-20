@@ -38,6 +38,11 @@ const groups = [
         title: 'Hairpin Theory',
         description: 'A rally simulator with gravity and air as settings: drive stages on Earth, the Moon, Mars and Titan.',
       },
+      {
+        slug: 'sodium-quay',
+        title: 'Sodium Quay',
+        description: 'An on-rails light-gun shooter: walk a frozen container port at night and stop the crew stripping a freighter.',
+      },
     ],
   },
   {
