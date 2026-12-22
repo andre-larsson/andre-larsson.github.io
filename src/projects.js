@@ -73,6 +73,11 @@ const groups = [
         title: 'Relativity Visualizer',
         description: 'Interactive Lorentz boost explorer for Minkowski coordinates and invariants.',
       },
+      {
+        slug: 'ps1-gfx',
+        title: 'PS1 Wobble Lab',
+        description: 'Interactive PlayStation 1 rendering simulator and comparison.',
+      },
     ],
   },
   {
