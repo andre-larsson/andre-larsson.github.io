@@ -43,6 +43,11 @@ const groups = [
         title: 'Sodium Quay',
         description: 'An on-rails light-gun shooter: walk a frozen container port at night and stop the crew stripping a freighter.',
       },
+      {
+        slug: 'tarn',
+        title: 'Tarn',
+        description: 'A PS1-style fishing game: fill your grandfather’s logbook, one fish at a time, on a Swedish forest lake.',
+      },
     ],
   },
   {
