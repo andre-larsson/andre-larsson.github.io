@@ -46,7 +46,7 @@ const groups = [
       {
         slug: 'tarn',
         title: 'Tarn',
-        description: 'A PS1-style fishing game: fill your grandfather’s logbook, one fish at a time, on a Swedish forest lake.',
+        description: 'A PS1-style fishing game: fill your grandfather’s logbook, one fish at a time, at a small lake behind the dunes in Skåne.',
       },
     ],
   },
