@@ -48,6 +48,11 @@ const groups = [
         title: 'Tarn',
         description: 'A PS1-style fishing game: fill your grandfather’s logbook, one fish at a time, at a small lake behind the dunes in Skåne.',
       },
+      {
+        slug: 'sandflykt',
+        title: 'Sandflykt',
+        description: 'A side-on night walk on the coast at Yngsjö, in pixel art: rest, let the sand move, and carry a drowned sailor to the churchyard.',
+      },
     ],
   },
   {
