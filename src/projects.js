@@ -53,6 +53,11 @@ const groups = [
         title: 'Sandflykt',
         description: 'A side-on night walk on the coast at Yngsjö, in pixel art: rest, let the sand move, and carry a drowned sailor to the churchyard.',
       },
+      {
+        slug: 'mittpunkten',
+        title: 'Mittpunkten',
+        description: 'A walk through Eslöv in 1998, by day or in the dark: the prototype of a horror game set in a junction town in Skåne.',
+      },
     ],
   },
   {
